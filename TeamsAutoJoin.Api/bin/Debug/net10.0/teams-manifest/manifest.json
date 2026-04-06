@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "f4c3950d-5de9-4c56-a107-de87cd29d2cb",
+  "packageName": "com.teamsautojoin.bot",
+  "developer": {
+    "name": "Dev",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "TeamsAutoJoinBot",
+    "full": "Teams Auto Join Bot"
+  },
+  "description": {
+    "short": "Bot de reuniones automático",
+    "full": "Bot que se une a reuniones de Teams automáticamente"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [
+    {
+      "botId": "f4c3950d-5de9-4c56-a107-de87cd29d2cb",
+      "scopes": ["personal", "team", "groupChat"],
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "unessayed-sarcological-matias.ngrok-free.app"
+  ]
+}
+

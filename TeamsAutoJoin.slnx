@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TeamsAutoJoin.Api/TeamsAutoJoin.Api.csproj" />
+  <Project Path="TeamsAutoJoin.Application/TeamsAutoJoin.Application.csproj" />
+  <Project Path="TeamsAutoJoin.Domain/TeamsAutoJoin.Domain.csproj" />
+  <Project Path="TeamsAutoJoin.Infrastructure/TeamsAutoJoin.Infrastructure.csproj" />
+</Solution>

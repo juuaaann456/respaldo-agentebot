@@ -1,0 +1,6 @@
+@TeamsAutoJoin.Api_HostAddress = http://localhost:5188
+
+GET {{TeamsAutoJoin.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

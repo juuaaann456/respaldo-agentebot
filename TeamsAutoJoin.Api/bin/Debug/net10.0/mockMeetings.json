@@ -1,0 +1,18 @@
+{
+  "value": [
+    {
+      "id": "1",
+      "userPrincipalName": "autojoin@prueba.com",
+      "subject": "Reunión de prueba",
+      "joinWebUrl": "https://teams.microsoft.com/l/meetup-join/12345",
+      "startDateTime": "2026-02-25T16:00:00Z"
+    },
+    {
+      "id": "2",
+      "userPrincipalName": "autojoin@prueba.com",
+      "subject": "Otra reunión de prueba",
+      "joinWebUrl": "https://teams.microsoft.com/l/meetup-join/67890",
+      "startDateTime": "2026-02-25T18:00:00Z"
+    }
+  ]
+}

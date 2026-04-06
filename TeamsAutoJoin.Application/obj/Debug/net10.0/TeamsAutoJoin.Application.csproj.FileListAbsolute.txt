@@ -1,0 +1,16 @@
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\bin\Debug\net10.0\TeamsAutoJoin.Application.deps.json
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\bin\Debug\net10.0\TeamsAutoJoin.Application.dll
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\bin\Debug\net10.0\TeamsAutoJoin.Application.pdb
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\bin\Debug\net10.0\TeamsAutoJoin.Domain.dll
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\bin\Debug\net10.0\TeamsAutoJoin.Domain.pdb
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.csproj.AssemblyReference.cache
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.AssemblyInfoInputs.cache
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.AssemblyInfo.cs
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.csproj.CoreCompileInputs.cache
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.sourcelink.json
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAut.0E2DBE05.Up2Date
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.dll
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\refint\TeamsAutoJoin.Application.dll
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\TeamsAutoJoin.Application.pdb
+C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Application\obj\Debug\net10.0\ref\TeamsAutoJoin.Application.dll

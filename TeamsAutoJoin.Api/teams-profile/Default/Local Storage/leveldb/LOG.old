@@ -1,0 +1,5 @@
+2026/03/12-10:43:12.305 4a4c Creating DB C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Api\teams-profile\Default\Local Storage\leveldb since it was missing.
+2026/03/12-10:43:12.316 4a4c Reusing MANIFEST C:\Users\anita\Downloads\TeamsAutoJoinBot\TeamsAutoJoin.Api\teams-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/12-10:45:06.380 4a4c Level-0 table #5: started
+2026/03/12-10:45:06.387 4a4c Level-0 table #5: 50052 bytes OK
+2026/03/12-10:45:06.389 4a4c Delete type=0 #3
